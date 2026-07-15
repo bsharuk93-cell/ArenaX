@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-display: "Inter", system-ui, sans-serif;
+}
+
+@layer base {
+  * {
+    @apply border-white/10;
+  }
+  html {
+    @apply scroll-smooth;
+  }
+  body {
+    @apply bg-ink-950 text-white antialiased;
+    background-image: radial-gradient(
+        1200px 600px at 50% -10%,
+        rgba(124, 58, 237, 0.18),
+        transparent 60%
+      ),
+      radial-gradient(800px 400px at 100% 0%, rgba(255, 122, 24, 0.08), transparent 55%);
+    background-attachment: fixed;
+  }
+  ::selection {
+    @apply bg-brand-purple/40 text-white;
+  }
+  /* Scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply rounded-full bg-ink-600;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-ink-500;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply tracking-tight;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply border border-white/10 bg-ink-800/60 backdrop-blur-md;
+  }
+  .gradient-text {
+    @apply bg-brand-gradient bg-clip-text text-transparent;
+  }
+  .card-hover {
+    @apply transition-all duration-300 hover:-translate-y-1 hover:border-brand-purple/40 hover:shadow-glow;
+  }
+  .grid-bg {
+    background-image: linear-gradient(to right, rgba(124, 58, 237, 0.06) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(124, 58, 237, 0.06) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+  .input-dark {
+    @apply h-11 w-full rounded-xl border border-white/10 bg-ink-900/70 px-3.5 text-sm text-white placeholder:text-white/30 focus:border-brand-purple-400 focus:outline-none focus:ring-2 focus:ring-brand-purple-400/30;
+  }
+}

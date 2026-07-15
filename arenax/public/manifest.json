@@ -1,0 +1,30 @@
+{
+  "name": "ArenaX - Esports Tournaments",
+  "short_name": "ArenaX",
+  "description": "ArenaX is an independent tournament management platform for battle royale esports.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07060d",
+  "theme_color": "#7C3AED",
+  "categories": ["games", "sports", "entertainment"],
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Tournaments",
+      "url": "/tournaments"
+    },
+    {
+      "name": "Wallet",
+      "url": "/wallet"
+    }
+  ]
+}
